@@ -1,6 +1,6 @@
 {
-  "fingerprint": "c5f6dc55c8770b70b08a8385f39feadaead470f0f063d218e2a20825017d3059",
-  "last_check": "2026-12-03T17:32:39.107300+00:00",
+  "fingerprint": "d89c26746db3960082c5bcb5fa41c5e6fec6ff4fd780d7dd7bd309aa409b7fe5",
+  "last_check": "2026-12-04T09:16:53.987865+00:00",
   "last_keyword_found": true,
   "showtimes": [
     "Fri Dec 18 @ 11:00 PM",
@@ -21,6 +21,7 @@
     "Fri Jan 08 @ 3:05 PM",
     "Fri Jan 08 @ 6:55 PM",
     "Mon Dec 14 @ 6:00 PM",
+    "Mon Dec 14 @ 9:40 PM",
     "Mon Dec 21 @ 11:00 PM",
     "Mon Dec 21 @ 12:35 PM",
     "Mon Dec 21 @ 3:55 PM",
@@ -87,6 +88,7 @@
     "Thu Jan 14 @ 2:00 PM",
     "Thu Jan 14 @ 6:00 PM",
     "Tue Dec 15 @ 6:00 PM",
+    "Tue Dec 15 @ 9:40 PM",
     "Tue Dec 22 @ 11:00 PM",
     "Tue Dec 22 @ 12:35 PM",
     "Tue Dec 22 @ 3:55 PM",
@@ -101,6 +103,8 @@
     "Tue Jan 12 @ 10:00 PM",
     "Tue Jan 12 @ 2:00 PM",
     "Tue Jan 12 @ 6:00 PM",
+    "Wed Dec 16 @ 6:00 PM",
+    "Wed Dec 16 @ 9:40 PM",
     "Wed Dec 23 @ 11:00 PM",
     "Wed Dec 23 @ 12:35 PM",
     "Wed Dec 23 @ 3:55 PM",
